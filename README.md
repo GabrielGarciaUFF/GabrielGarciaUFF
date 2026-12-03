@@ -7,7 +7,7 @@ Estudo Ciência da Computação na Universidade Federal Fluminense (UFF) e sou b
 - **Diretório de grupos PET e ProPET da UFF** — Implementei uma versão em PHP e JSON com busca, filtros e ordenação. O projeto deu origem a um artigo que apresentei em coautoria no COBENGE 2026. [Página publicada na UFF](https://www.telecom.uff.br/pet/petws/contatos/solucao_GabrielNG/pets_uff_GabrielNG.php) · [Repositório](https://github.com/GabrielGarciaUFF/PET-TELE-WEB-2)
 - **Oficina de machine learning na SeTel** — Preparei o material e ministrei, com dois colegas do PET-Tele, uma atividade sobre previsão de temperatura mensal no Rio de Janeiro com Python e XGBoost. [Dados e descrição da oficina](https://github.com/GabrielGarciaUFF/Oficina-ML)
 - **Simulador MIC-1** — Trabalho em grupo de Arquitetura de Computadores. O simulador em Python permite acompanhar microinstruções, registradores e cache hierárquico. [Repositório](https://github.com/GabrielGarciaUFF/Mic-I-Simulador-ARQ)
-- **Projeto Lab Sons** — Jogo 2D em Python e PPlay com combate, efeitos visuais e sistema de áudio. [Repositório](https://github.com/GabrielGarciaUFF/projeto_lab)
+- **Projeto Lab de Jogos** — Jogo 2D em Python e PPlay com combate, efeitos visuais e sistema de áudio. [Repositório](https://github.com/GabrielGarciaUFF/projeto_lab)
 
 ## Estudos em C
 
